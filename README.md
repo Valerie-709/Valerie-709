@@ -1,16 +1,53 @@
-## Hi there 👋
 
-<!--
-**Valerie-709/Valerie-709** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h1 align="center">Valerie González</h1>
 
-Here are some ideas to get you started:
+<p align="center">
+  Systems Engineering Student | Software Development
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  Interested in software architecture, application development, and database technologies.
+  I focus on understanding how systems work and building practical applications through code.
+</p>
+
+---
+
+### Technical Focus
+
+- Software development and application design
+- Relational and non-relational databases
+- Backend and frontend technologies
+- Data structures and programming fundamentals
+
+### Technologies & Tools
+
+**Programming Languages**
+- Python
+- Java
+- JavaScript
+
+**Web Development**
+- React
+- Node.js
+- HTML & CSS
+
+**Databases**
+- MySQL
+- MongoDB
+- Oracle Database
+
+**Tools**
+- Git & GitHub
+- Visual Studio Code
+- Eclipse
+
+### Education
+
+**Systems Engineering**
+- Universidad de Investigación y Desarrollo (UDI)
+- Undergraduate student
+
+### Connect
+
+- [LinkedIn](https://linkedin.com/in/valerie-gonzalez-giraldo-b04a482a0)
+- [GitHub](https://github.com/Valerie-709)
